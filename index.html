@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planogram Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Planogram Generator</h1>
+        
+        <div class="chat-section">
+            <div class="auth-section">
+                <label for="jwtToken">JWT Token:</label>
+                <input type="password" id="jwtToken" placeholder="Enter your JWT token...">
+            </div>
+            
+            <div class="input-area">
+                <textarea id="promptInput" placeholder="Describe the planogram you want to generate..."></textarea>
+                <button id="generateBtn">Generate Planogram</button>
+            </div>
+            
+            <div id="status" class="status"></div>
+            
+            <div id="planogramDisplay" class="planogram-display"></div>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
