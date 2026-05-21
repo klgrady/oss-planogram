@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planogram Viewer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Planogram Viewer</h1>
+        
+        <div class="chat-section">
+            <div class="input-area">
+                <textarea id="jsonInput" placeholder="Paste your planogram JSON here..."></textarea>
+                <button id="renderBtn">Render Planogram</button>
+            </div>
+            
+            <div id="status" class="status"></div>
+            
+            <div id="planogramDisplay" class="planogram-display"></div>
+        </div>
+    </div>
+    
+    <script src="viewer.js" type="module"></script>
+</body>
+</html>
